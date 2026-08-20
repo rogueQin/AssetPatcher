@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>45/10 工作休息屏保</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <p class="kicker" id="phase-kicker">当前状态</p>
+      <h1 id="phase-label">读取中…</h1>
+      <p class="countdown" id="countdown">--:--</p>
+      <p class="hint" id="hint"></p>
+      <label class="toggle">
+        <input type="checkbox" id="enabled" />
+        <span>启用日程</span>
+      </label>
+      <div class="actions">
+        <button type="button" id="open-options">设置</button>
+        <button type="button" id="preview-rest" class="ghost">预览休息屏</button>
+      </div>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
