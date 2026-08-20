@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>45/10 设置</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>45/10 工作休息屏保</h1>
+      <p class="lead">
+        浏览器插件不能改 Windows 系统屏保文件，但可以按本地时间从早上开始循环：工作 45 分钟，休息 10 分钟，休息时全屏遮罩当前浏览器。
+      </p>
+      <form id="form">
+        <fieldset>
+          <legend>日程</legend>
+          <label>开始时间 <input type="time" id="startTime" required /></label>
+          <label>结束时间 <input type="time" id="endTime" required /></label>
+          <label>工作（分钟） <input type="number" id="workMinutes" min="1" max="180" required /></label>
+          <label>休息（分钟） <input type="number" id="restMinutes" min="1" max="60" required /></label>
+        </fieldset>
+        <fieldset>
+          <legend>生效星期</legend>
+          <div class="weekdays" id="weekdays"></div>
+        </fieldset>
+        <fieldset>
+          <legend>休息时行为</legend>
+          <label class="check"><input type="checkbox" id="fullscreenRest" /> 打开全屏休息窗口</label>
+          <label class="check"><input type="checkbox" id="blockBrowsing" /> 遮罩普通网页，阻止继续浏览</label>
+          <label class="check"><input type="checkbox" id="notify" /> 阶段切换时发送系统通知</label>
+          <label class="check"><input type="checkbox" id="enabled" /> 启用日程</label>
+        </fieldset>
+        <div class="actions">
+          <button type="submit">保存</button>
+          <p id="status" role="status"></p>
+        </div>
+      </form>
+    </main>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

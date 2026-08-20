@@ -1,0 +1,52 @@
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(90, 120, 180, 0.28), transparent 42%),
+    radial-gradient(circle at 82% 78%, rgba(40, 70, 110, 0.4), transparent 46%),
+    #070b14;
+  color: #f7f1e4;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  overflow: hidden;
+}
+
+main {
+  text-align: center;
+  padding: 24px;
+}
+
+.kicker {
+  margin: 0;
+  letter-spacing: 0.42em;
+  font-size: 14px;
+  color: #ffd43b;
+}
+
+h1 {
+  margin: 18px 0 8px;
+  font-size: clamp(40px, 8vw, 92px);
+  font-weight: 600;
+}
+
+.countdown {
+  margin: 0;
+  font-size: clamp(48px, 10vw, 120px);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+}
+
+.sub {
+  margin-top: 18px;
+  color: #c9d4e4;
+  font-size: 18px;
+}
